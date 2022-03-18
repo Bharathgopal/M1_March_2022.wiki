@@ -6,4 +6,4 @@
 * [Unable to complete Pull Request on First Day on Github](https://github.com/Bharathgopal/M1_March_2022/issues/130)
 
 * [Project Guidance and Submission](https://github.com/Bharathgopal/M1_March_2022/issues/140)
-* [Software Installation Windows OS - Where to install Doxygen, Valgrind and vs code??](https://github.com/Bharathgopal/M1_March_2022/issues/135)
+* [Software Installation Windows OS - Where to install Doxygen, Valgrind and VS code??](https://github.com/Bharathgopal/M1_March_2022/issues/135)
