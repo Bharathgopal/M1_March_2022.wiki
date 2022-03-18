@@ -7,7 +7,7 @@ Welcome to the M1_March_2022 wiki!
     * [HackerEarth](https://www.hackerearth.com/practice/)
 * Linux OS and Command Line Interface
     * [CISCO NDG Linux](https://www.netacad.com/courses/os-it/ndg-linux-unhatched)
-* GitHub Learning: 
+* Git and GitHub: 
     * [First Day on GitHub](https://lab.github.com/githubtraining/first-day-on-github)
     * [learn-git-basics-skillup](https://www.simplilearn.com/learn-git-basics-skillup)
     * [Git Immersion](https://gitimmersion.com/)
