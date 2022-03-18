@@ -9,6 +9,9 @@ Welcome to the M1_March_2022 wiki!
     * [CISCO NDG Linux](https://www.netacad.com/courses/os-it/ndg-linux-unhatched)
 * GitHub Learning: 
     * [First Day on GitHub](https://lab.github.com/githubtraining/first-day-on-github)
+    * [learn-git-basics-skillup](https://www.simplilearn.com/learn-git-basics-skillup)
+    * [Git Immersion](https://gitimmersion.com/)
+
 * C Programming Concepts 
     * [overiq](https://overiq.com/c-programming-101/)
     * [aticleworld](https://aticleworld.com/c-tutorial/)
