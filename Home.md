@@ -16,6 +16,7 @@ Welcome to the M1_March_2022 wiki!
 * C Programming Concepts 
     * [overiq](https://overiq.com/c-programming-101/)
     * [aticleworld](https://aticleworld.com/c-tutorial/)
+    * [Coding Standard](https://en.cppreference.com/w/c)
 
 # Software setup
 * [Windows](https://github.com/stepin654321/MiniProject_Template/blob/master/Windows_Setup.md)
