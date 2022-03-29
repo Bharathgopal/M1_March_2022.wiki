@@ -1,4 +1,4 @@
-#To write Unit test case
+# To write Unit test case
 * Write code as functions
 * Functions work on passed data. Do not use printf and scanf.
 * Functions must return data or status
